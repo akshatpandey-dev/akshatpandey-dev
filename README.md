@@ -42,12 +42,4 @@
 
 ---
 
-### 📂 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Attendance Calculator](https://github.com/akshatpandey-dev/attendance-calculator) | PHP attendance calculator with safe bunk logic, target planner, and bunk simulator | PHP, JavaScript |
-
----
-
 ⭐️ From [akshatpandey-dev](https://github.com/akshatpandey-dev)
