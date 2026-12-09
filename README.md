@@ -38,9 +38,8 @@
 
 ### 📊 GitHub Stats
 
-[![Akshat's GitHub stats](https://github-readme-stats.vercel.app/api?username=akshatpandey-dev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/akshatpandey-dev)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshatpandey-dev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/akshatpandey-dev)
+[![Akshat's GitHub stats](https://github-stats-extended.vercel.app/api?username=akshatpandey-dev&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/akshatpandey-dev)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=akshatpandey-dev&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/akshatpandey-dev)
 
 ---
 
